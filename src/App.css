@@ -1,0 +1,22 @@
+/* App.css */
+ .pp{
+  font-weight: 750;
+  font-size:35px ;
+  margin:10px;
+  margin-bottom: 25px;
+
+ 
+}
+input{
+  width:100% ; 
+}
+
+.itemslist{
+  text-align:left; 
+}
+.kgrow{
+  margin: 10px 8px ; 
+}
+.kgbutton{
+ min-width:50px ; 
+}
